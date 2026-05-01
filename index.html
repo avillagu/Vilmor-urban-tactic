@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vilmor Urban Tactic | Urbanismo Táctico e Infraestructura Vial</title>
+    <meta name="description" content="Vilmor Urban Tactic diseña, fabrica e instala intervenciones urbanas ágiles con termoplástico preformado. Espacios más seguros y vibrantes para ciudades inteligentes.">
+    <meta property="og:title" content="Vilmor Urban Tactic | Innovando Caminos">
+    <meta property="og:description" content="Transformamos ciudades con urbanismo táctico. Diseño, fabricación e instalación de intervenciones urbanas de alto impacto.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== TOP BAR ===== -->
+    <div class="top-bar" id="top-bar">
+        <div class="top-bar__container">
+            <span class="top-bar__info">NIT: 901736578-2 · Innovando Caminos</span>
+            <nav class="top-bar__nav">
+                <a href="#servicios">Servicios</a>
+                <a href="#portafolio">Portafolio</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- ===== HEADER / NAVBAR ===== -->
+    <header class="header" id="header">
+        <div class="header__bg"></div>
+        <div class="header__container">
+            <a href="#" class="header__logo">
+                <img src="logo/Logo.png" alt="Vilmor Urban Tactic Logo" id="header-logo">
+                <div class="header__brand-text">
+                    <span class="brand-vilmor">VILMOR</span>
+                    <span class="brand-urban">URBAN TACTIC</span>
+                </div>
+            </a>
+            <nav class="header__nav" id="main-nav">
+                <a href="#nosotros" class="nav-link">NOSOTROS</a>
+                <a href="#servicios" class="nav-link">SERVICIOS</a>
+                <a href="#ventajas" class="nav-link">VENTAJAS</a>
+                <a href="#portafolio" class="nav-link">PORTAFOLIO</a>
+                <a href="#contacto" class="nav-link nav-link--cta">CONTACTO</a>
+            </nav>
+            <button class="header__burger" id="burger-btn" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== MOBILE MENU ===== -->
+    <div class="mobile-menu" id="mobile-menu">
+        <nav class="mobile-menu__nav">
+            <a href="#nosotros" class="mobile-link">Nosotros</a>
+            <a href="#servicios" class="mobile-link">Servicios</a>
+            <a href="#ventajas" class="mobile-link">Ventajas</a>
+            <a href="#portafolio" class="mobile-link">Portafolio</a>
+            <a href="#contacto" class="mobile-link">Contacto</a>
+        </nav>
+    </div>
+
+    <main id="main">
+
+        <!-- ===== HERO SECTION ===== -->
+        <section class="hero" id="hero">
+            <div class="hero__video-container">
+                <video autoplay muted loop playsinline class="hero__video" id="hero-video">
+                    <source src="videos/Video envigado 1.mp4" type="video/mp4">
+                </video>
+                <div class="hero__overlay"></div>
+            </div>
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    <span class="hero__title-line">Transformamos Ciudades con</span>
+                    <span class="hero__title-accent">Urbanismo Táctico</span>
+                </h1>
+                <p class="hero__subtitle">Diseñamos, fabricamos e instalamos intervenciones urbanas ágiles, estéticas y de alto impacto.</p>
+                <a href="#servicios" class="hero__cta" id="hero-cta">
+                    EXPLORAR SERVICIOS
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+                </a>
+            </div>
+            <div class="hero__scroll-indicator" id="scroll-indicator">
+                <div class="hero__scroll-line"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT / NOSOTROS ===== -->
+        <section class="about" id="nosotros">
+            <div class="about__glow"></div>
+            <div class="about__container">
+                <h2 class="about__title">Vilmor Urban Tactic convierte el gris del asfalto en <span class="text-accent">áreas de vida</span> y seguridad</h2>
+                <p class="about__description">El urbanismo táctico es nuestra herramienta para mejorar la movilidad y la seguridad mediante intervenciones de rápida implementación. Nos especializamos en el uso de termoplástico preformado, garantizando materiales de alta resistencia, retroreflectivos y antideslizantes.</p>
+                <p class="about__description">Creamos espacios funcionales en ciclorrutas, parques, zonas escolares y áreas de convivencia ciudadana, cumpliendo estrictamente con la normativa técnica.</p>
+            </div>
+        </section>
+
+        <!-- ===== SERVICES / SERVICIOS (Cards like MP Materials) ===== -->
+        <section class="services" id="servicios">
+            <div class="services__container">
+                <div class="services__header">
+                    <h2 class="section-title">Nuestros Servicios</h2>
+                    <p class="section-subtitle">Soluciones integrales en urbanismo táctico y señalización vial</p>
+                </div>
+                <div class="services__grid">
+
+                    <article class="service-card" id="service-diseno">
+                        <div class="service-card__image">
+                            <img src="imagenes/Imagen envigado 2.jpeg" alt="Diseño Urbano">
+                        </div>
+                        <h3 class="service-card__title">Diseño Urbano</h3>
+                        <p class="service-card__text">Planificación estratégica de intervenciones tácticas que equilibran estética y funcionalidad vial.</p>
+                    </article>
+
+                    <article class="service-card" id="service-termoplastico">
+                        <div class="service-card__image">
+                            <img src="imagenes/Imagen envigado.jpeg" alt="Termoplástico Preformado">
+                        </div>
+                        <h3 class="service-card__title">Termoplástico Preformado</h3>
+                        <p class="service-card__text">Material de larga duración, alta visibilidad y resistencia al tráfico pesado.</p>
+                    </article>
+
+                    <article class="service-card" id="service-pasos">
+                        <div class="service-card__image">
+                            <img src="imagenes/Pasos peatonales3.png" alt="Pasos Peatonales 3D">
+                        </div>
+                        <h3 class="service-card__title">Pasos Peatonales 3D</h3>
+                        <p class="service-card__text">Intervenciones de alto impacto visual que obligan a reducir la velocidad.</p>
+                    </article>
+
+                    <article class="service-card" id="service-ciclorutas">
+                        <div class="service-card__image">
+                            <img src="imagenes/Ciclo rutas.png" alt="Ciclorrutas">
+                        </div>
+                        <h3 class="service-card__title">Ciclorrutas</h3>
+                        <p class="service-card__text">Demarcación clara y colorida para ciclistas y movilidad sostenible.</p>
+                    </article>
+
+                    <article class="service-card" id="service-juegos">
+                        <div class="service-card__image">
+                            <img src="imagenes/Juegos didacticos.jpg" alt="Juegos de Piso">
+                        </div>
+                        <h3 class="service-card__title">Juegos de Piso</h3>
+                        <p class="service-card__text">Rayuelas, laberintos y juegos didácticos plasmados en el suelo para espacios educativos y recreativos.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ADVANTAGES / VENTAJAS (Light background like MP's values section) ===== -->
+        <section class="advantages" id="ventajas">
+            <div class="advantages__container">
+                <h2 class="section-title section-title--dark">¿Por qué elegirnos?</h2>
+                <p class="section-subtitle section-subtitle--dark">Ventajas que marcan la diferencia en cada proyecto</p>
+                <div class="advantages__grid">
+
+                    <div class="advantage-item" id="adv-agil">
+                        <div class="advantage-item__icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="24" cy="24" r="20"/>
+                                <polyline points="16,24 22,30 32,18"/>
+                            </svg>
+                        </div>
+                        <h3 class="advantage-item__title">Implementación Ágil</h3>
+                        <p class="advantage-item__text">Resultados visibles en corto tiempo sin obras civiles pesadas.</p>
+                    </div>
+
+                    <div class="advantage-item" id="adv-seguridad">
+                        <div class="advantage-item__icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M24 4L6 12v12c0 10 8 16 18 20 10-4 18-10 18-20V12L24 4z"/>
+                            </svg>
+                        </div>
+                        <h3 class="advantage-item__title">Seguridad Vial</h3>
+                        <p class="advantage-item__text">Organiza el flujo vehicular y protege al peatón.</p>
+                    </div>
+
+                    <div class="advantage-item" id="adv-estetica">
+                        <div class="advantage-item__icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M8 40l8-16 6 8 8-12 10 20H8z"/>
+                                <circle cx="36" cy="12" r="4"/>
+                            </svg>
+                        </div>
+                        <h3 class="advantage-item__title">Estética Urbana</h3>
+                        <p class="advantage-item__text">Embellece zonas deterioradas, recuperando el orgullo local.</p>
+                    </div>
+
+                    <div class="advantage-item" id="adv-convivencia">
+                        <div class="advantage-item__icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="16" cy="16" r="6"/>
+                                <circle cx="32" cy="16" r="6"/>
+                                <path d="M4 36c0-6 5-10 12-10s12 4 12 10"/>
+                                <path d="M28 36c0-6 5-10 12-10s12 4 12 10"/>
+                            </svg>
+                        </div>
+                        <h3 class="advantage-item__title">Convivencia</h3>
+                        <p class="advantage-item__text">Crea puntos de encuentro e integración social.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== VALUES (3 core values - dark section) ===== -->
+        <section class="values" id="valores">
+            <div class="values__container">
+                <div class="values__grid">
+                    <div class="value-block" id="val-1">
+                        <div class="value-block__number">01</div>
+                        <h3 class="value-block__title">Materiales Certificados</h3>
+                        <p class="value-block__text">Utilizamos termoplástico preformado de grado industrial, con certificaciones de retroreflectividad y resistencia antideslizante. Materiales que cumplen y superan la normativa técnica colombiana.</p>
+                    </div>
+                    <div class="value-block" id="val-2">
+                        <div class="value-block__number">02</div>
+                        <h3 class="value-block__title">Ejecución Precisa</h3>
+                        <p class="value-block__text">Cada intervención es planificada con rigor técnico y ejecutada con equipos especializados. Entregamos resultados de calidad en tiempos récord, sin interrumpir el flujo normal de la ciudad.</p>
+                    </div>
+                    <div class="value-block" id="val-3">
+                        <div class="value-block__number">03</div>
+                        <h3 class="value-block__title">Impacto Comunitario</h3>
+                        <p class="value-block__text">Cada proyecto transforma la relación de las personas con su entorno. Creamos espacios que generan pertenencia, seguridad y calidad de vida para comunidades enteras.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PORTFOLIO / PORTAFOLIO (Carousel like MP's applications) ===== -->
+        <section class="portfolio" id="portafolio">
+            <div class="portfolio__container">
+                <h2 class="section-title">Proyectos Realizados</h2>
+                <p class="section-subtitle">Impacto visible en cada ciudad que intervenimos</p>
+                
+                <div class="portfolio__carousel" id="portfolio-carousel">
+                    <div class="portfolio__track" id="portfolio-track">
+
+                        <div class="portfolio__slide">
+                            <div class="portfolio__slide-image">
+                                <img src="imagenes/Pasos peatonales.png" alt="Pasos peatonales coloridos" loading="lazy">
+                                <div class="portfolio__slide-overlay">
+                                    <div class="portfolio__slide-tag">Pasos Peatonales</div>
+                                </div>
+                            </div>
+                            <div class="portfolio__slide-info">
+                                <h3>Pasos Peatonales Artísticos</h3>
+                                <p>Intervenciones con termoplástico de colores que combinan seguridad vial con arte urbano.</p>
+                            </div>
+                        </div>
+
+                        <div class="portfolio__slide">
+                            <div class="portfolio__slide-image">
+                                <img src="imagenes/Ciclo rutas2.png" alt="Ciclorrutas" loading="lazy">
+                                <div class="portfolio__slide-overlay">
+                                    <div class="portfolio__slide-tag">Ciclorrutas</div>
+                                </div>
+                            </div>
+                            <div class="portfolio__slide-info">
+                                <h3>Ciclorrutas Seguras</h3>
+                                <p>Demarcación de alta visibilidad para ciclistas, promoviendo la movilidad sostenible.</p>
+                            </div>
+                        </div>
+
+                        <div class="portfolio__slide">
+                            <div class="portfolio__slide-image">
+                                <img src="imagenes/Ciclo rutas3.png" alt="Señalización ciclovías" loading="lazy">
+                                <div class="portfolio__slide-overlay">
+                                    <div class="portfolio__slide-tag">Señalización</div>
+                                </div>
+                            </div>
+                            <div class="portfolio__slide-info">
+                                <h3>Señalización Vial</h3>
+                                <p>Demarcación horizontal de alta resistencia en zonas de alto tráfico vehicular y peatonal.</p>
+                            </div>
+                        </div>
+
+                        <div class="portfolio__slide">
+                            <div class="portfolio__slide-image">
+                                <img src="imagenes/Juegos didacticos.jpg" alt="Juegos de piso didácticos" loading="lazy">
+                                <div class="portfolio__slide-overlay">
+                                    <div class="portfolio__slide-tag">Juegos de Piso</div>
+                                </div>
+                            </div>
+                            <div class="portfolio__slide-info">
+                                <h3>Juegos Didácticos</h3>
+                                <p>Rayuelas y juegos en el suelo que transforman patios escolares en espacios de aprendizaje.</p>
+                            </div>
+                        </div>
+
+                        <div class="portfolio__slide">
+                            <div class="portfolio__slide-image">
+                                <img src="imagenes/Rieles antideslizantes.jpeg" alt="Rieles antideslizantes" loading="lazy">
+                                <div class="portfolio__slide-overlay">
+                                    <div class="portfolio__slide-tag">Antideslizante</div>
+                                </div>
+                            </div>
+                            <div class="portfolio__slide-info">
+                                <h3>Rieles Antideslizantes</h3>
+                                <p>Tratamiento con termoplástico para superficies seguras en zonas de alto flujo peatonal.</p>
+                            </div>
+                        </div>
+
+                        <div class="portfolio__slide">
+                            <div class="portfolio__slide-image">
+                                <img src="imagenes/Imagen envigado 3.jpeg" alt="Proyecto Envigado" loading="lazy">
+                                <div class="portfolio__slide-overlay">
+                                    <div class="portfolio__slide-tag">Envigado</div>
+                                </div>
+                            </div>
+                            <div class="portfolio__slide-info">
+                                <h3>Intervención Envigado</h3>
+                                <p>Señalización completa con demarcación vial y pasos peatonales de alto impacto.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="portfolio__controls">
+                        <button class="portfolio__btn portfolio__btn--prev" id="portfolio-prev" aria-label="Anterior">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                        </button>
+                        <div class="portfolio__dots" id="portfolio-dots"></div>
+                        <button class="portfolio__btn portfolio__btn--next" id="portfolio-next" aria-label="Siguiente">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CTA SECTION (Like MP's sustainability) ===== -->
+        <section class="cta-section" id="cta">
+            <div class="cta-section__bg">
+                <img src="imagenes/Ciclo rutas3.png" alt="" loading="lazy">
+                <div class="cta-section__overlay"></div>
+            </div>
+            <div class="cta-section__content">
+                <h2 class="cta-section__title">Transformando espacios urbanos con responsabilidad</h2>
+                <p class="cta-section__text">Cada intervención está diseñada para generar impacto positivo en la movilidad, la seguridad y la calidad de vida de las comunidades.</p>
+                <a href="#contacto" class="cta-section__button" id="cta-button">
+                    SOLICITAR COTIZACIÓN
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17l9.2-9.2M17 17V7.8H7.8"/></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section class="contact" id="contacto">
+            <div class="contact__container">
+                <div class="contact__info">
+                    <h2 class="section-title">Hablemos de tu<br><span class="text-accent">próximo proyecto</span></h2>
+                    <p class="contact__desc">¿Tienes una zona que necesita intervención? Cuéntanos sobre tu proyecto y te asesoramos sin costo.</p>
+                    <div class="contact__details">
+                        <div class="contact__detail-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Colombia</span>
+                        </div>
+                        <div class="contact__detail-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+                            <span>+57 302 535 5694</span>
+                        </div>
+                        <div class="contact__detail-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,7 12,13 2,7"/></svg>
+                            <span>contacto@vilmorurbantactic.com</span>
+                        </div>
+                        <div class="contact__detail-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            <span>NIT: 901736578-2</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact__form" id="contact-form">
+                    <div class="contact__form-group">
+                        <input type="text" id="contact-name" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="contact__form-group">
+                        <input type="email" id="contact-email" placeholder="Tu email" required>
+                    </div>
+                    <div class="contact__form-group">
+                        <input type="text" id="contact-city" placeholder="Ciudad del proyecto">
+                    </div>
+                    <div class="contact__form-group">
+                        <textarea id="contact-message" placeholder="Cuéntanos sobre tu proyecto..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="contact__submit" id="contact-submit">
+                        ENVIAR MENSAJE
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="footer">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <img src="logo/Logo.png" alt="Vilmor Urban Tactic" class="footer__logo">
+                    <p class="footer__tagline">Innovando Caminos</p>
+                    <div class="footer__social">
+                        <a href="https://www.instagram.com/vilmorurban?igsh=MTg3OG43ajd0eWhudA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-link" id="social-instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn" class="social-link" id="social-linkedin">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://wa.me/573025355694" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-link" id="social-whatsapp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__links-title">Empresa</h4>
+                    <a href="#nosotros" class="footer__link">Nosotros</a>
+                    <a href="#servicios" class="footer__link">Servicios</a>
+                    <a href="#ventajas" class="footer__link">Ventajas</a>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__links-title">Servicios</h4>
+                    <a href="#service-diseno" class="footer__link">Diseño Urbano</a>
+                    <a href="#service-termoplastico" class="footer__link">Termoplástico</a>
+                    <a href="#service-pasos" class="footer__link">Pasos Peatonales</a>
+                    <a href="#service-ciclorutas" class="footer__link">Ciclorrutas</a>
+                    <a href="#service-juegos" class="footer__link">Juegos de Piso</a>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__links-title">Contacto</h4>
+                    <a href="#contacto" class="footer__link">Cotización</a>
+                    <a href="#portafolio" class="footer__link">Portafolio</a>
+                    <span class="footer__link footer__link--static">NIT: 901736578-2</span>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2025 Vilmor Urban Tactic. Todos los derechos reservados.</p>
+                <p>Innovando Caminos · Colombia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
